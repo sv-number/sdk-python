@@ -4,7 +4,7 @@ Python client for the [SV Number](https://sms-verification-number.com/) API. Ord
 phone number, receive the SMS verification code, finish or cancel the activation.
 
 The API is sms-activate compatible. Full method reference:
-[API documentation](https://sms-verification-number.com/en/api-sms-activate/).
+[Receive SMS API](https://sms-verification-number.com/en/api-sms-activate/).
 
 ## Install
 
@@ -106,7 +106,7 @@ SVN_LIVE_TEST=1 SVN_API_KEY=... pytest -m live   # optional, read-only calls
 ## Links
 
 - Website: https://sms-verification-number.com/
-- API documentation: https://sms-verification-number.com/en/api-sms-activate/
+- [SMS activation API documentation](https://sms-verification-number.com/en/api-sms-activate/)
 
 ## License
 
